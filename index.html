@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sumas con autocorrección</title>
+  <link rel="stylesheet" href="/style.css" />
+  <!-- Carga diferida: garantiza que el DOM exista antes del JS -->
+
+  <style>
+    /* opcional: estilos mínimos para el timer/mensajes */
+    #timer { font-weight: 700; }
+    #resultado { margin-top: .75rem; font-weight: 600; }
+    .toolbar { display:flex; gap:.5rem; align-items:center; margin:.75rem 0; }
+  </style>
+</head>
+<body>
+  <header>header</header>
+  <nav>navegador</nav>
+
+  <main>
+    <h1>Sumas aleatorias (1–10) — autocorrección</h1>
+
+    <div class="toolbar" aria-live="polite">
+      <button id="startBtn" type="button">▶️ Comenzar</button>
+      <span>Tiempo restante: <span id="timer">60</span> s</span>
+    </div>
+
+    <div id="resultado" aria-live="polite"></div>
+
+    <section id="container">
+        div
+      <div id="ejercicios"></div>
+    </section>
+  </main>
+
+  <footer>footer</footer>
+</body>
+  <script src="/math-card.js" defer></script>
+  <script>
+  const main = document.getElementById("ejercicios");
+    for (let i = 0; i < 20; i++) {
+      main.appendChild(document.createElement("math-card"));
+    }
+    </script>
+  <script src="/app.js" defer></script>
+</html>
